@@ -1,7 +1,7 @@
 Welcome to the iEEGLAB wiki!
 
 
-# Load your dataset
+# [1.-Load-your-dataset](https://github.com/amisepa/iEEGLAB/wiki/1.-Load-your-dataset)
 
 # Load your 3D electrode coordinates
 
