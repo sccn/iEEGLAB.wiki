@@ -5,10 +5,8 @@ Welcome to the iEEGLAB wiki!
 
 # [2. Load your 3D electrode coordinates](https://github.com/amisepa/iEEGLAB/wiki/2.-Load-your-3D-electrode-coordinates)  
 
-# Load you events (for event-related applications)
+# 3. Preprocess the data
 
-# Preprocess the data
-
-# Run within-subject statistics
+# 4. Run within-subject statistics
 
 
