@@ -7,7 +7,7 @@ Welcome to the iEEGLAB wiki!
 
 # [3. Preprocess your iEEG data](https://github.com/amisepa/iEEGLAB/wiki/3.-Preprocess-iEEG-data)
 
-# [4. Visualize your iEEG event data](https://github.com/amisepa/iEEGLAB/wiki/Visualize-your-iEEG-event-data)
+# [4. Visualize your iEEG event data](https://github.com/amisepa/iEEGLAB/wiki/4.-Visualize-your-iEEG-event-data)
 
 # 5. Run within-subject statistics
 
