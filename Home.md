@@ -56,7 +56,7 @@ Same for the events, Click "Browse" > select the tsv file containing the event m
 
 <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events2.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events3.png" width="30%" />
 
-Note that by default, to make these steps faster and easier, the iEEGLAB plugin will take you to the folder where you loaded the EEGLAB dataset, stored in EEG.filepath. Also, the plugin supports .csv files, if you do not have these .tsv files. IMPORTANT: if your dataset already contains events (stored in EEG.event after loading the data into EEGLAB), you do not need to select a events.tsv file. 
+iEEGLAB automatically loaded the electrode XYZ coordinates and events from the two .tsv files, matching them with the iEEG data, runs checks, etc. Note that by default, to make these steps faster and easier, the iEEGLAB plugin will take you to the folder where you loaded the EEGLAB dataset. Also, the plugin supports .csv files, if you do not have these .tsv files. IMPORTANT: if your dataset already contains events (stored in EEG.event after loading the data into EEGLAB), you do not need to select a events.tsv file. 
 
 A new EEGLAB interface pops-up automatically to select:
 1) electrodes of interest (e.g., if you wish to only analyze a few specific electrodes) 
@@ -67,19 +67,17 @@ Here, we leave the default "All" to include all electrodes and events for subseq
 
 <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/5_select_elecs_and_events.png" width="50%" />
 
-And we see the following ouputs in MATLAB's command window:
+And we see the following outputs in MATLAB's command window:
 
 <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/5_cmd_window_outputs.png" width="50%" />
 
 
 
-<img width="602" height="538" alt="Screenshot 2025-10-21 at 3 52 33 PM" src="https://github.com/user-attachments/assets/b432d4f7-f688-4597-ac65-ba674580e15e" />
-
-Launch these GUI via one command line:
+You can launch all these steps via one command line:
 `EEG = ieeglab_load(EEG);`
 
 
-iEEGLAB then automatically loads the selected electrode coordinates and events from the two .tsv files, matching them with the iEEG data, runs checks, etc. 
+
 
 
 2) Visualize iEEG electrodes in a 3D glass brain space. If you have a Pial Surface file from Freesurfer (generated from participant's MRI), iEEGLAB automatically searches for it in the participant's folder. 
