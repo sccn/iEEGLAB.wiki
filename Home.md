@@ -18,6 +18,8 @@ Navigate to your local eeglab folder (where you installed it) > plugins folder a
 
 `git clone https://github.com/amisepa/iEEGLAB.git`
 
+Note: once the iEEGLAB repository is inside the eeglab>plugins folder, eeglab will add the paths to the plugin and functions automatically when you launch EEGLAB. Otherwise, you can also clone/place the iEEGLAB folder somewhere else on your computer and manually add the path to the folder in MATLAB (if preferred).
+
 
 # 2. Load the tutorial sEEG dataset
 
