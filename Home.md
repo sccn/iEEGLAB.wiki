@@ -91,10 +91,8 @@ Go to the iEEGLAB tab in EEGLAB > Click on "Visualize electrodes" > Select the t
 <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs1.png" width="40%" /> <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs2.png" width="40%" />
 <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs3.png" width="50%" />
 
-<video controls playsinline preload="metadata" style="width:80%;max-width:800px">
-  <source src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs3.mp4" type="video/mp4">
-  Your browser can’t play this video.
-</video>
+![Electrode visualization](https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs3.gif)
+
 
 
 
