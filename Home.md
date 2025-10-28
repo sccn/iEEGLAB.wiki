@@ -1,7 +1,7 @@
 Welcome to the iEEGLAB wiki!
 
 
-# 1. Install the iEEGLAB plugin
+# 1. Installing the iEEGLAB plugin
 
 1) via the extension manager
 
