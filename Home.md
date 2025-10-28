@@ -39,9 +39,18 @@ Navigate to File > Load existing dataset > navigate to eeglab > plugins > iEEGLA
 
 <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/2_load_dataset.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/2_load_dataset2.png" width="50%" />
 
-# [2. Load your 3D electrode coordinates](https://github.com/amisepa/iEEGLAB/wiki/2.-Load-your-3D-electrode-coordinates)  
+# 2. Load your 3D electrode coordinates & events from the subject's .tsv files
 
-1) Select the .tsv/.csv file containing the Cartesian (XYZ) coordinates
+In EEGLAB, go to the iEEGLAB tab > Load electrode coordinates and events
+
+<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/2_load_dataset.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/3_load_tsv_elecs_and_events.png" width="50%" />
+
+Loading electrodes coordinates is mandatory, whereas loading events is optional (if events are already contained by EEGLAB dataset depending on how the data were collected, or if the application is continuous like epilepsy or medical monitoring). 
+
+Click the "Browse" button and select the tsv file containing the sEEG electrodes spatial 3D (XYZ) coordinates, named "sub-02_ses-ieeg01_electrodes.tsv" > click "Open"
+
+<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates2.png" width="50%" />
+
 
 <img width="516" height="448" alt="Screenshot 2025-10-21 at 3 51 13 PM" src="https://github.com/user-attachments/assets/7447554a-9c8e-4d17-ba31-6a85643e0b8a" />
 
