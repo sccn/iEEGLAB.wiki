@@ -107,6 +107,9 @@ If the surface files are not available, the plugin falls back to dipfit's standa
 
 # 5. Preprocess the iEEG data
 
+1) Navigate again to the iEEGLAB tab > click on "Preprocess iEEG data" 
+2) A new interface pops-up to select some preprocessing parameters. 
+
 <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/7_preprocess1.png" width="40%" />
 
 <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/7_preprocess2.png" width="40%" />
@@ -115,14 +118,26 @@ If the surface files are not available, the plugin falls back to dipfit's standa
 
 
 
-# 5. Visualize raw time series and events
+# 6. Data visualizations
+
+
+Usual the default EEGLAB command line:  `pop_eegplot(EEG,1,1,1);`
 
 
 
-Usual EEGLAB command line: 
-`pop_eegplot(EEG,1,1,1);`
+# 7.1. Run within-subject statistics with EEGLAB built-in functions
 
 
-# 5. Run within-subject statistics (in dev.)
+
+# 7.2. Run within-subject statistics using the Canonical Response Parameterization (CRP) method by Miller et al. (2023)
+
+[in dev]
+
+
+# 7.3. Run within-subject statistics using the LIMO-EEG plugin
+
+[in testing]
+
+
 
 
