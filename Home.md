@@ -78,9 +78,9 @@ You can launch all these steps via one command line:
 
 
 
+# 4. Visualize the iEEG electrodes on a 3D glass brain
 
-
-2) Visualize iEEG electrodes in a 3D glass brain space. If you have a Pial Surface file from Freesurfer (generated from participant's MRI), iEEGLAB automatically searches for it in the participant's folder. 
+Visualize iEEG electrodes in a 3D glass brain space. If you have a Pial Surface file from Freesurfer (generated from participant's MRI), iEEGLAB automatically searches for it in the participant's folder. 
 
 <img width="514" height="450" alt="gui_visualize_electrodes" src="https://github.com/user-attachments/assets/e4eee0e9-d593-4fdd-807b-840ff561338f" />
 
