@@ -51,6 +51,9 @@ Click the "Browse" button and select the tsv file containing the sEEG electrodes
 
 <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates2.png" width="30%" />
 
+Same for the events, Click "Browse" > select the tsv file containing the event markers, named "4_load_events1"
+
+
 <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events2.png" width="30%" />
 
 Note that by default, to make these steps faster and easier, the iEEGLAB plugin will take you to the folder where you loaded the EEGLAB dataset, stored in EEG.filepath.
