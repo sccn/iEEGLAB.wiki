@@ -92,7 +92,7 @@ Go to the iEEGLAB tab in EEGLAB > Click on "Visualize electrodes" > Select the t
 <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs3.png" width="50%" />
 
 <video width="50%" controls>
-  <source src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/demo.mp4" type="video/mp4">
+  <source src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs3.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
