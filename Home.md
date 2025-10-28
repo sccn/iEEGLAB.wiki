@@ -37,8 +37,8 @@ Open MATLAB and open EEGLAB by typing eeglab in your MATLAB command window:
 
 Navigate to File > Load existing dataset > navigate to eeglab > plugins > iEEGLAB > tutorial > dataset_seeg > select the file named "sub-02_ses-ieeg01_task-ccep_run-01_ieeg.set" > click open 
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/2_load_dataset.png" width="70%" />
-
+<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/2_load_dataset.png" width="50%" >
+<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/2_load_dataset2.png" width="50%" />
 
 # [2. Load your 3D electrode coordinates](https://github.com/amisepa/iEEGLAB/wiki/2.-Load-your-3D-electrode-coordinates)  
 
