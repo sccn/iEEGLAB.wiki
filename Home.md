@@ -9,7 +9,7 @@ Welcome to the iEEGLAB wiki!
 
 2) via Github download
 
-<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/1_download.png" width="50%" />
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/1_download.png" width="70%" />
 
 
 3) via Git clone
@@ -39,24 +39,24 @@ Open MATLAB and open EEGLAB by typing eeglab in your MATLAB command window:
 
 Navigate to File > Load existing dataset > navigate to eeglab > plugins > iEEGLAB > tutorial > dataset_seeg > select the file named "sub-02_ses-ieeg01_task-ccep_run-01_ieeg.set" > click open 
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/2_load_dataset.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/2_load_dataset2.png" width="50%" />
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/2_load_dataset.png" width="30%" /> <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/2_load_dataset2.png" width="50%" />
 
 # 2. Load your 3D electrode coordinates & events from the subject's .tsv files
 
 In EEGLAB, go to the iEEGLAB tab > Load electrode coordinates and events
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/2_load_dataset.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/3_load_tsv_elecs_and_events.png" width="30%" />
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/2_load_dataset.png" width="30%" /> <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/3_load_tsv_elecs_and_events.png" width="30%" />
 
 Loading electrodes coordinates is mandatory, whereas loading events is optional (if events are already contained by EEGLAB dataset depending on how the data were collected, or if the application is continuous like epilepsy or medical monitoring). 
 
 Click the "Browse" button and select the tsv file containing the sEEG electrodes spatial 3D (XYZ) coordinates, named "sub-02_ses-ieeg01_electrodes.tsv" > click "Open"
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates2.png" width="30%" />
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/4_load_elec_coordinates1.png" width="30%" /> <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/4_load_elec_coordinates2.png" width="30%" />
 
 Same for the events, Click "Browse" > select the tsv file containing the event markers, named "sub-02_ses-ieeg01_task-ccep_run-01_events.tsv" > Click "Ok"
 
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events2.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events3.png" width="30%" />
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/4_load_events1.png" width="30%" /> <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/4_load_events2.png" width="30%" /> <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/4_load_events3.png" width="30%" />
 
 A new EEGLAB interface pops-up automatically to select:
 1) electrodes of interest (e.g., if you wish to only analyze a few specific electrodes) 
@@ -65,11 +65,11 @@ A new EEGLAB interface pops-up automatically to select:
 
 Here, we leave the default "All" to include all electrodes and events for subsequent analysis. 
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/5_select_elecs_and_events.png" width="50%" />
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/5_select_elecs_and_events.png" width="50%" />
 
 And we see the following outputs in MATLAB's command window:
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/5_cmd_window_outputs.png" width="50%" />
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/5_cmd_window_outputs.png" width="50%" />
 
 iEEGLAB automatically loaded the electrode XYZ coordinates and events from the two .tsv files, matched the electrode labels to ensure the spatial coordinates match the correct electrode (with 2 fallback methods for best success), runs checks, etc. Here we can see that 100% of electrodes were matched. 
 Note that by default, to make these steps faster and easier, the iEEGLAB plugin will take you to the folder where you loaded the EEGLAB dataset. Also, the plugin supports .csv files, if you do not have these .tsv files. IMPORTANT: if your dataset already contains events (stored in EEG.event after loading the data into EEGLAB), you do not need to select a events.tsv file. 
@@ -88,8 +88,8 @@ Go to the iEEGLAB tab in EEGLAB > Click on "Visualize electrodes" > Select the t
 
 
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/6_vis_elecs1.png" width="40%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/6_vis_elecs2.png" width="40%" />
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/6_vis_elecs3.png" width="50%" />
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs1.png" width="40%" /> <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs2.png" width="40%" />
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs3.png" width="50%" />
 
 <video width="50%" controls>
   <source src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/demo.mp4" type="video/mp4">
