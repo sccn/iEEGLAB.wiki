@@ -115,15 +115,14 @@ If the surface files are not available, the plugin falls back to dipfit's standa
 
 
 
-# [4. Visualize your iEEG event data](https://github.com/amisepa/iEEGLAB/wiki/4.-Visualize-your-iEEG-event-data)
-
 # 5. Visualize raw time series and events
 
-<img width="513" height="446" alt="gui_visualize_time-series_and_events" src="https://github.com/user-attachments/assets/6a413db9-0b2d-48e4-80e9-ab7764060f0a" />
+
 
 Usual EEGLAB command line: 
 `pop_eegplot(EEG,1,1,1);`
 
-# 5. Run within-subject statistics
+
+# 5. Run within-subject statistics (in dev.)
 
 
