@@ -43,16 +43,21 @@ Navigate to File > Load existing dataset > navigate to eeglab > plugins > iEEGLA
 
 In EEGLAB, go to the iEEGLAB tab > Load electrode coordinates and events
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/2_load_dataset.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/3_load_tsv_elecs_and_events.png" width="50%" />
+<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/2_load_dataset.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/3_load_tsv_elecs_and_events.png" width="30%" />
 
 Loading electrodes coordinates is mandatory, whereas loading events is optional (if events are already contained by EEGLAB dataset depending on how the data were collected, or if the application is continuous like epilepsy or medical monitoring). 
 
 Click the "Browse" button and select the tsv file containing the sEEG electrodes spatial 3D (XYZ) coordinates, named "sub-02_ses-ieeg01_electrodes.tsv" > click "Open"
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates2.png" width="50%" />
+<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates2.png" width="30%" />
+
+<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events2.png" width="30%" />
+
+Note that by default, to make these steps faster and easier, the iEEGLAB plugin will take you to the folder where you loaded the EEGLAB dataset, stored in EEG.filepath.
 
 
-<img width="516" height="448" alt="Screenshot 2025-10-21 at 3 51 13 PM" src="https://github.com/user-attachments/assets/7447554a-9c8e-4d17-ba31-6a85643e0b8a" />
+
+
 
 <img width="701" height="260" alt="Screenshot 2025-10-21 at 3 51 54 PM" src="https://github.com/user-attachments/assets/f8188900-3333-4770-a7bf-4221378af4fc" />
 
