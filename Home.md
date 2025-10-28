@@ -105,10 +105,13 @@ If the surface files are not available, the plugin falls back to dipfit's standa
 
 
 
+# 5. Preprocess the iEEG data
 
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/7_preprocess1.png" width="40%" />
 
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/7_preprocess2.png" width="40%" />
 
-# [3. Preprocess your iEEG data](https://github.com/amisepa/iEEGLAB/wiki/3.-Preprocess-iEEG-data)
+<img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/7_preprocess3.png" width="40%" />
 
 
 
