@@ -23,7 +23,7 @@ Navigate to your local eeglab folder (where you installed it) > plugins folder a
 
 Dataset description: 
 This sEEG dataset is subject 2 from this BIDS dataset: https://nemar.org/dataexplorer/detail?dataset_id=ds004696
-See publication here for more detail: https://pmc.ncbi.nlm.nih.gov/articles/PMC10538586/
+The dataset in brief, patients were resting in the hospital bed, while single pulse stimulation was performed. The stimulation had a duration of 200 μs, was biphasic and had an amplitude of 6mA. See publication here for more detail on the dataset and the Cortico-cortical evoked potentials (CCEP) methods: https://pmc.ncbi.nlm.nih.gov/articles/PMC10538586/
 For tutorial purposes, we:
 - removed the first 369 s of data before the experiment started, 
 - adjusted events timestamps accordingly
@@ -56,11 +56,20 @@ Same for the events, Click "Browse" > select the tsv file containing the event m
 
 <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events2.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events3.png" width="30%" />
 
-Note that by default, to make these steps faster and easier, the iEEGLAB plugin will take you to the folder where you loaded the EEGLAB dataset, stored in EEG.filepath. Also, the plugin supports .csv files, if you do not have these .tsv files. 
+Note that by default, to make these steps faster and easier, the iEEGLAB plugin will take you to the folder where you loaded the EEGLAB dataset, stored in EEG.filepath. Also, the plugin supports .csv files, if you do not have these .tsv files. IMPORTANT: if your dataset already contains events (stored in EEG.event after loading the data into EEGLAB), you do not need to select a events.tsv file. 
 
+A new EEGLAB interface pops-up automatically to select:
+1) electrodes of interest (e.g., if you wish to only analyze a few specific electrodes) 
+2) the event field of interest from the .tsv file (by default the code detects the stimulation site by electrode name, but if you wish you can switch to stimulation site by number, or whichever field you may have in your .tsv events file). 
+3) the events of interest (if you wish to only analyze specific conditions/events/stimuli). 
 
+Here, we leave the default "All" to include all electrodes and events for subsequent analysis. 
 
+<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/5_select_elecs_and_events.png" width="50%" />
 
+And we see the following ouputs in MATLAB's command window:
+
+<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/5_cmd_window_outputs.png" width="50%" />
 
 
 
