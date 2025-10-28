@@ -9,7 +9,7 @@ Welcome to the iEEGLAB wiki!
 
 2) via Github download
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/1_download.png" width="50%" />
+<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/1_download.png" width="70%" />
 
 
 
