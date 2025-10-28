@@ -93,7 +93,7 @@ Go to the iEEGLAB tab in EEGLAB > Click on "Visualize electrodes" > Select the t
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs3_2.gif" width="80%">
+  <img src="https://raw.githubusercontent.com/amisepa/iEEGLAB/main/tutorial/images/6_vis_elecs3_opt.gif" width="80%">
   <br>
   <em>Interactive 3D rotation of the glass brain and electrodes</em>
 </p>
