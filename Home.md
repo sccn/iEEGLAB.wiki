@@ -51,18 +51,18 @@ Click the "Browse" button and select the tsv file containing the sEEG electrodes
 
 <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_elec_coordinates2.png" width="30%" />
 
-Same for the events, Click "Browse" > select the tsv file containing the event markers, named "4_load_events1"
+Same for the events, Click "Browse" > select the tsv file containing the event markers, named "sub-02_ses-ieeg01_task-ccep_run-01_events.tsv" > Click "Open"
 
 
-<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events2.png" width="30%" />
+<img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events1.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events2.png" width="30%" /> <img src="https://github.com/amisepa/iEEGLAB/blob/main/tutorial/images/4_load_events3.png" width="30%" />
 
-Note that by default, to make these steps faster and easier, the iEEGLAB plugin will take you to the folder where you loaded the EEGLAB dataset, stored in EEG.filepath.
-
-
+Note that by default, to make these steps faster and easier, the iEEGLAB plugin will take you to the folder where you loaded the EEGLAB dataset, stored in EEG.filepath. Also, the plugin supports .csv files, if you do not have these .tsv files. 
 
 
 
-<img width="701" height="260" alt="Screenshot 2025-10-21 at 3 51 54 PM" src="https://github.com/user-attachments/assets/f8188900-3333-4770-a7bf-4221378af4fc" />
+
+
+
 
 <img width="602" height="538" alt="Screenshot 2025-10-21 at 3 52 33 PM" src="https://github.com/user-attachments/assets/b432d4f7-f688-4597-ac65-ba674580e15e" />
 
