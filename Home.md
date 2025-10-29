@@ -171,7 +171,16 @@ Install XQuartz: https://www.xquartz.org/
 
 Download FreeSurfer from the official site: https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall
 
-MAC: Right-click the .pkg file in Downloads → Open --> If macOS Gatekeeper blocks the FreeSurfer installer: 2.1) go to: Apple Menu → System Settings → Privacy & Security 2.2) Scroll down until you see a message like: “‘freesurfer-macOS-darwin_arm64-8.1.0.pkg’ was blocked because it is not from an identified developer.” 2.3) Click “Allow Anyway”. 2.4) Control-click the .pkg file again and choose Open → then click Open in the new dialog. It will now install normally.
 
-Once FreeSurfer is installed, you’ll want your terminal to automatically load its environment variables (like FREESURFER_HOME, SUBJECTS_DIR, etc.) every time you open a new Terminal window.
+Installation tips for MAC OS users:
+
+If macOS Gatekeeper blocks the FreeSurfer installer, go to: 
+
+System Settings > Privacy & Security > Scroll down until you see something like: ‘freesurfer-macOS-darwin_arm64-7.4.1.pkg’ was blocked because it is not from an identified developer.” 2.3) > Click “Allow Anyway”.
+
+<img width="484" height="192" alt="Screenshot 2025-10-29 at 11 38 11 AM" src="https://github.com/user-attachments/assets/d926da90-5935-43fd-b51e-57f08277c768" />
+
+
+Right-click the .pkg file again > Open > it should now install normally.
+
 
