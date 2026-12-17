@@ -5,4 +5,7 @@
 - [Re-referencing compared](4-Re-referencing-compared)
 - [CARLA (ds004977)](5-CARLA-ds004977)
 - [Laplacian, profile curves, phase](6-Laplacian-profile-curves-phase)
+- [Condition contrasts (ds004194)](7-Condition-contrasts-ds004194)
+- [Heartbeats, BrainBeats (ds004696)](8-Heartbeat-evoked-responses-ds004696)
+- [Entropy, aperiodic, ASCENT (ds003848)](9-Entropy-aperiodic-ASCENT-ds003848)
 - [README](https://github.com/sccn/iEEGLAB#readme)
